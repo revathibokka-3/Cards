@@ -1,0 +1,80 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to right, aqua, red
+  
+  , purple);
+  min-height: 100vh;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px 40px;
+  flex-wrap: wrap;
+}
+
+.card{
+  width: 300px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h1{
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(to right, orange, gold);
+  color: white;
+  border-radius: 50%;
+  line-height: 120px;
+  margin: -70px auto 20px;
+  font-size: 45px;
+}
+
+.card:nth-child(2) h1{
+  background: linear-gradient(to right, deeppink, crimson);
+}
+
+.card:nth-child(3) h1{
+  background: linear-gradient(to right, violet, purple);
+}
+
+.card p{
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.btn{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: deeppink;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.card:nth-child(1) .btn{
+  background: orange;
+}
+
+.card:nth-child(3) .btn{
+  background: purple;
+}
+
+.btn:hover{
+  opacity: 0.8;
+}
